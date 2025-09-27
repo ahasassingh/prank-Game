@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Loading Quest</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main id="app-container">
+
+        <!-- 1. Landing Page -->
+        <section id="landing-page" class="screen active">
+            <div class="content-wrapper">
+                <h1 class="title">Fake Loading Quest</h1>
+                <p class="subtitle">Ready to experience the slowest load ever? Choose your difficulty and test your patience.</p>
+                
+                <div id="difficulty-selector" class="difficulty-selector">
+                    <h2>Choose Difficulty:</h2>
+                    <button class="btn difficulty-btn" data-difficulty="Mild">Mild</button>
+                    <button class="btn difficulty-btn" data-difficulty="Spicy">Spicy</button>
+                    <button class="btn difficulty-btn" data-difficulty="Nuclear">Nuclear</button>
+                </div>
+
+                <button id="start-btn" class="btn btn-start" disabled>Select a Difficulty</button>
+            </div>
+        </section>
+
+        <!-- 2. Game/Loading Screen -->
+        <section id="game-screen" class="screen">
+            <div class="game-ui">
+                <div class="progress-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div id="progress-text" class="progress-text">0%</div>
+                <p id="status-message" class="status-message">Initializing...</p>
+            </div>
+
+            <!-- Container for interactive mini-tasks -->
+            <div id="task-container"></div>
+
+            <div class="game-footer">
+                <button id="quit-btn" class="btn btn-quit">Quit Loading</button>
+                <button id="mute-btn" class="btn btn-icon">🔊</button>
+            </div>
+        </section>
+
+        <!-- 3. End Screen -->
+        <section id="end-screen" class="screen">
+            <div class="content-wrapper">
+                <h1 class="title">Quest Loaded!</h1>
+                <p class="subtitle">You survived the slowest load in history!</p>
+                <div class="badge">
+                    <span class="badge-icon">🏆</span>
+                    <span class="badge-text">Patience Master</span>
+                </div>
+                <div class="end-buttons">
+                    <button id="share-btn" class="btn">Share</button>
+                    <button id="restart-btn" class="btn">Restart</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
